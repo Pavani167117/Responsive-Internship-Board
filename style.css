@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+.header {
+    background: #5146a5;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.search-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.search-section h2 {
+    margin-bottom: 18px;
+    color: #5146a5;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: 3px solid #b9b1ff;
+    border-color: #5146a5;
+}
+
+#resultCount {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.internship-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.internship-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+    border-top: 4px solid #5146a5;
+    transition: transform 0.2s;
+}
+
+.internship-card:hover {
+    transform: translateY(-5px);
+}
+
+.internship-card h3 {
+    color: #5146a5;
+    margin-bottom: 10px;
+}
+
+.internship-card p {
+    margin: 7px 0;
+}
+
+.domain {
+    display: inline-block;
+    background: #eeeaff;
+    color: #5146a5;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.apply-btn {
+    display: inline-block;
+    background: #5146a5;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.apply-btn:hover {
+    background: #352c83;
+}
+
+.apply-btn:focus-visible {
+    outline: 3px solid #f0a500;
+    outline-offset: 3px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    color: #c0392b;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #24213d;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+    .internship-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .internship-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        padding: 18px;
+    }
+}
